@@ -45,6 +45,7 @@ Notes:
 
 - Volume is always 0 for forex data from this source and is dropped.
 - Open prices are less reliable than Close in this data (for example, some days have Open equal to High), so features are built mainly from Close, with High and Low used for volatility measures.
+- The raw data has quality problems that the Meeting 10 notebook handles: five rows in 2008 with prices that spike far from the days around them and reverse the next day (suspected misdated rows from the source), one invalid daily Low in 2012, and about three weeks of missing data in August 2008.
 - Check Yahoo Finance's terms of use before redistributing the raw data. If in doubt, do not commit `data/` and let the notebook download it.
 
 ## Method
@@ -122,12 +123,12 @@ streamlit run app/app.py
 
 | Name | Student ID | Role |
 | --- | --- | --- |
-| [Name 1] | [NIM] | [e.g. team lead and modelling] |
-| [Name 2] | [NIM] | [e.g. data and features] |
-| [Name 3] | [NIM] | [e.g. prototype] |
-| [Name 4] | [NIM] | [e.g. documentation] |
+| [Name 1] | [NIM] | team lead and modelling |
+| [Name 2] | [NIM] | data and features |
+| Abdul | 243100424 | prototype |
+| [Name 4] | [NIM] | documentation |
 
-Lecturer: [Lecturer name]
+Lecturer: Raden Nur Rachman Dzakiyullah, S.Kom., M.Sc., Ph.D.
 
 ## Credits and references
 
@@ -137,4 +138,4 @@ Lecturer: [Lecturer name]
 
 ## License
 
-[For educational use only.]
+["For educational use only".]
