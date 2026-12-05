@@ -123,10 +123,10 @@ streamlit run app/app.py
 
 | Name | Student ID | Role |
 | --- | --- | --- |
-| [Name 1] | [NIM] | team lead and modelling |
-| [Name 2] | [NIM] | data and features |
-| Abdul | 243100424 | prototype |
-| [Name 4] | [NIM] | documentation |
+| Pangestu | 243100413 | team lead and modelling |
+| Kharisma | 243100410 | data and features |
+| Abdul, Gamblang | 243100424, 243100407 | prototype |
+| Arfah, Ahnaf | 243100425, 243100414 | documentation |
 
 Lecturer: Raden Nur Rachman Dzakiyullah, S.Kom., M.Sc., Ph.D.
 
