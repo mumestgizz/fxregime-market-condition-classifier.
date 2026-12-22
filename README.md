@@ -11,7 +11,7 @@ This is an educational project and not financial advice.
 | 9 | Project initiation and problem formulation | Done (proposal and progress report in `docs/`) |
 | 10 | Data understanding and preparation | Done (notebook, cleaned data, report) |
 | 11 | Model development and evaluation | Done (see Results) |
-| 12 | Product design and prototype | Planned |
+| 12 | Product design and prototype | Done (Streamlit prototype in `app/`) |
 | 13 | Integration and testing | Planned |
 | 14 | Article, poster, pitch deck | Planned |
 | 15 | Showcase | Planned |
@@ -96,7 +96,7 @@ The results are limited to one currency pair and one test period. The Random For
 │   └── processed/        eurusd_clean.csv, eurusd_features_labeled.csv, train.csv, test.csv
 ├── notebooks/            P10 preprocessing, P11 modeling
 ├── models/               fxregime_models.joblib, fxregime_meta.json, model_comparison.csv
-├── app/                  Streamlit dashboard (planned)
+├── app/                  Streamlit dashboard (app.py)
 └── reports/              article, poster, pitch deck (planned)
 ```
 
@@ -113,7 +113,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-The dashboard, planned for Meetings 12 and 13, will start with:
+The dashboard has three pages (market condition, Ranging or Trending, model performance). Put the cleaned data, `train.csv` and `test.csv` in `data/processed/` and the model files in `models/`, then run from the repository root:
 
 ```bash
 streamlit run app/app.py
