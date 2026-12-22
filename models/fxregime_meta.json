@@ -1,0 +1,38 @@
+{
+  "features": [
+    "ret_1",
+    "ret_5",
+    "ret_10",
+    "ret_20",
+    "vol_10",
+    "vol_20",
+    "vol_ratio",
+    "atr_14",
+    "range_hl",
+    "dist_sma20",
+    "dist_sma50",
+    "sma20_sma50",
+    "macd",
+    "macd_hist",
+    "rsi_14",
+    "bb_width",
+    "bb_pos"
+  ],
+  "classes": [
+    "Trending Turun",
+    "Ranging",
+    "Trending Naik"
+  ],
+  "horizon": 5,
+  "K": 0.5,
+  "best_by_cv": "Random Forest",
+  "sklearn_version": "1.6.1",
+  "train_period": [
+    "2005-03-28",
+    "2022-07-25"
+  ],
+  "test_period": [
+    "2022-08-02",
+    "2026-11-20"
+  ]
+}
