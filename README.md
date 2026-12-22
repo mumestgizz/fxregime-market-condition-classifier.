@@ -123,12 +123,14 @@ streamlit run app/app.py
 
 | Name | Student ID | Role |
 | --- | --- | --- |
-| [Name 1] | [NIM] | [role] |
-| [Name 2] | [NIM] | [role] |
-| [Name 3] | [NIM] | [role] |
-| [Name 4] | [NIM] | [role] |
+| Pangestu | 243100 | Ketua |
+| Abdul | 243100424 | anggota|
+| Kharisma | 243100 | anggota |
+| Gamblang | 243100 | anggota |
+| Arfah | [243100 | anggota |
+| Ahnaf] | 243100 | anggota |
 
-Lecturer: [lecturer name]
+Lecturer: Raden Nur Rachman Dzakiyullah, S.Kom., M.Sc., Ph.D.
 
 ## Credits
 
@@ -136,4 +138,4 @@ Price data comes from Yahoo Finance through `yfinance`. The code uses pandas, Nu
 
 ## License
 
-[choose a license, for example MIT, or write "for educational use only"]
+["for educational use only"]
